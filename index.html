@@ -3,74 +3,578 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>СтройДом — строительные работы</title>
+
+  <title>СтройДом — строительные и ремонтные работы в Московской области</title>
+  <meta name="description" content="СтройДом в Московской области: каркасные дома, строительство домов под ключ, фундамент, бетонные работы, отмостка, бетонный заезд, пристройка к дому, терраса, веранда, сайдинг, ремонт, отделка, ремонт и замена кровли, кровля и фасады, бани и срубы.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- Код подтверждения Яндекс Вебмастера -->
   <meta name="yandex-verification" content="337724ebeed22586" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="СтройДом — строительные и ремонтные работы в Московской области">
+  <meta property="og:description" content="Каркасные дома под ключ, фундамент, бетонные работы, кровля, фасады, бани и срубы. Работаем по всей Московской области.">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b3527'/><path d='M22 54 L50 28 L78 54 L78 78 L22 78 Z' fill='%231fae63'/><rect x='43' y='58' width='14' height='20' fill='%23fff'/></svg>">
+
   <style>
+    :root {
+      --deep: #0b3527;
+      --deep-2: #062419;
+      --brand: #1fae63;
+      --brand-2: #0e8a4c;
+      --mint: #e8f6ee;
+      --line: #e2ede6;
+      --bg: #f6faf8;
+      --surface: #ffffff;
+      --ink: #10231a;
+      --muted: #5d7267;
+      --radius: 20px;
+      --shadow: 0 4px 24px rgba(11, 53, 39, 0.07);
+      --shadow-hover: 0 18px 40px rgba(11, 53, 39, 0.14);
+    }
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: Arial, sans-serif; color: #1f2937; background: #f2faf4; line-height: 1.6; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      color: var(--ink);
+      background: #ffffff;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
     a { color: inherit; text-decoration: none; }
-    header { background: #0f3d2a; color: #fff; padding: 14px 20px; text-align: center; }
-    .logo { font-weight: 700; font-size: 22px; }
-    .hero { background: linear-gradient(135deg, #0f3d2a, #2e7d32); color: #fff; padding: 50px 20px; text-align: center; }
-    .hero h1 { font-size: 28px; margin-bottom: 12px; }
-    .hero p { color: #d7ecd9; margin-bottom: 20px; }
-    .btn { display: inline-block; background: #2e7d32; color: #fff; padding: 12px 22px; border-radius: 8px; font-weight: 700; }
-    section { padding: 40px 20px; }
-    .container { max-width: 1000px; margin: 0 auto; }
-    h2 { text-align: center; font-size: 24px; margin-bottom: 20px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; }
-    .card { background: #fff; padding: 18px; border-radius: 10px; box-shadow: 0 3px 10px rgba(0,0,0,0.07); }
-    .card h3 { color: #0f3d2a; margin-bottom: 8px; font-size: 17px; }
-    .advantages { background: #e3f2e8; }
-    .contacts { background: #0f3d2a; color: #fff; text-align: center; }
-    .contacts p { margin-bottom: 10px; color: #d7ecd9; }
-    footer { background: #082616; color: #9cc7a8; text-align: center; padding: 16px; font-size: 13px; }
+    img { max-width: 100%; display: block; }
+    section { padding: 84px 20px; background: #ffffff; }
+    .container { max-width: 1140px; margin: 0 auto; }
+
+    /* ===== Шапка ===== */
+    .site-header {
+      position: sticky; top: 0; z-index: 100;
+      background: #ffffff;
+      border-bottom: 1px solid #e6efe9;
+    }
+    .header-inner {
+      max-width: 1140px; margin: 0 auto; padding: 12px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 18px;
+    }
+    .logo {
+      font-weight: 800; font-size: 21px; color: #0b3527; letter-spacing: 0.3px;
+      display: inline-flex; align-items: center; gap: 9px; white-space: nowrap;
+    }
+    .logo::before {
+      content: ""; width: 30px; height: 30px;
+      background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231fae63'/><path d='M22 54 L50 28 L78 54 L78 78 L22 78 Z' fill='%230b3527'/><rect x='43' y='58' width='14' height='20' fill='%23fff'/></svg>") center/contain no-repeat;
+    }
+    .nav { display: flex; gap: 26px; }
+    .nav a { color: #33463c; font-size: 15px; font-weight: 500; transition: color 0.15s; }
+    .nav a:hover { color: #0e8a4c; }
+    .header-phone {
+      font-weight: 700; font-size: 15px; color: #0b3527; white-space: nowrap;
+      padding: 9px 16px; border-radius: 999px;
+      background: #eaf5ee;
+      border: 1px solid #cfe6d8;
+      transition: background 0.15s;
+    }
+    .header-phone:hover { background: #dff0e6; }
+
+    /* ===== Hero с фото современного дома ===== */
+    .hero {
+      position: relative; overflow: hidden;
+      padding: 110px 20px 120px;
+      text-align: center; color: #ffffff;
+      background:
+        linear-gradient(180deg, rgba(4, 22, 15, 0.78) 0%, rgba(4, 22, 15, 0.55) 50%, rgba(4, 22, 15, 0.82) 100%),
+        url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80')
+        center / cover no-repeat;
+    }
+    .hero .container { position: relative; z-index: 1; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 9px;
+      padding: 8px 16px; margin-bottom: 24px; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #d8efe2; font-size: 13px; font-weight: 600;
+    }
+    .badge i {
+      width: 8px; height: 8px; border-radius: 50%; background: #3ddc84;
+      box-shadow: 0 0 0 4px rgba(61, 220, 132, 0.18);
+    }
+    .hero h1 {
+      font-size: clamp(30px, 5.4vw, 54px);
+      line-height: 1.12; font-weight: 800; letter-spacing: -0.02em;
+      margin-bottom: 20px; color: #ffffff;
+    }
+    .hero h1 .accent {
+      background: linear-gradient(90deg, #8ff0a8, #e9ff9d);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .hero p {
+      color: #dbeae1; font-size: clamp(15px, 1.9vw, 18px);
+      max-width: 760px; margin: 0 auto 34px;
+    }
+    .hero-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 15px 30px; border-radius: 999px;
+      font-weight: 700; font-size: 16px; cursor: pointer;
+      border: 2px solid transparent;
+      background: linear-gradient(135deg, #1fae63, #0e8a4c);
+      color: #fff;
+      box-shadow: 0 12px 30px rgba(31, 174, 99, 0.38);
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 18px 36px rgba(31, 174, 99, 0.46); }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: rgba(255, 255, 255, 0.35);
+      color: #ffffff; box-shadow: none;
+    }
+    .btn-ghost:hover { background: rgba(255, 255, 255, 0.2); box-shadow: none; }
+
+    .stats { display: flex; justify-content: center; gap: 44px; flex-wrap: wrap; margin-top: 52px; }
+    .stat { text-align: center; }
+    .stat b { display: block; font-size: 30px; font-weight: 800; color: #ffffff; letter-spacing: -0.02em; line-height: 1.15; }
+    .stat span { font-size: 13px; color: #b9d6c6; }
+
+    /* ===== Заголовки секций ===== */
+    .section-head { text-align: center; max-width: 700px; margin: 0 auto 48px; }
+    .eyebrow {
+      display: inline-block; font-size: 12px; font-weight: 800;
+      letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--brand); margin-bottom: 12px;
+    }
+    .section-head h2 {
+      font-size: clamp(26px, 3.6vw, 38px); font-weight: 800;
+      letter-spacing: -0.02em; color: var(--deep); line-height: 1.18;
+    }
+    .section-head p { color: var(--muted); font-size: 16px; margin-top: 12px; }
+
+    /* ===== Услуги ===== */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 24px;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s;
+    }
+    .card:hover { transform: translateY(-5px); box-shadow: var(--shadow-hover); border-color: #bfe6cf; }
+    .card .ico {
+      width: 46px; height: 46px; border-radius: 13px;
+      display: grid; place-items: center;
+      background: var(--mint); color: var(--brand-2);
+      margin-bottom: 16px;
+    }
+    .card .ico svg { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .card h3 { font-size: 16.5px; font-weight: 700; color: var(--deep); margin-bottom: 7px; line-height: 1.3; }
+    .card p { font-size: 14.5px; color: var(--muted); }
+
+    /* ===== Галерея ===== */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+    }
+    .photo {
+      border-radius: 18px; overflow: hidden; background: #e9f1ec;
+      aspect-ratio: 4 / 3;
+      box-shadow: var(--shadow);
+      cursor: zoom-in;
+    }
+    .photo img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
+    .photo:hover img { transform: scale(1.06); }
+
+    /* ===== Города ===== */
+    .chips { display: flex; flex-wrap: wrap; gap: 9px; justify-content: center; max-width: 1000px; margin: 0 auto; }
+    .chip {
+      padding: 8px 15px; border-radius: 999px;
+      background: #f6faf8; border: 1px solid var(--line);
+      font-size: 14px; color: #33463c; font-weight: 500;
+      transition: border-color 0.15s, color 0.15s, background 0.15s;
+    }
+    .chip:hover { border-color: var(--brand); color: var(--brand-2); background: var(--mint); }
+
+    /* ===== Контакты ===== */
+    .contacts-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; }
+    .contact-block {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+    .contact-block h3 { font-size: 19px; font-weight: 800; color: var(--deep); margin-bottom: 16px; }
+    .contact-line { margin: 9px 0; font-size: 15.5px; color: var(--muted); }
+    .contact-line a { color: var(--brand-2); font-weight: 700; }
+    .contact-line a:hover { text-decoration: underline; }
+
+    .messengers { display: flex; gap: 9px; flex-wrap: wrap; margin-top: 20px; }
+    .msg {
+      display: inline-block; padding: 11px 18px; border-radius: 999px;
+      color: #fff; font-weight: 700; font-size: 14px;
+      transition: opacity 0.15s, transform 0.15s;
+    }
+    .msg:hover { opacity: 0.88; transform: translateY(-1px); }
+    .msg-wa { background: #25D366; }
+    .msg-tg { background: #229ED9; }
+    .msg-max { background: #6C5CE7; }
+
+    form.lead-form { display: flex; flex-direction: column; gap: 12px; }
+    form.lead-form input,
+    form.lead-form textarea {
+      width: 100%; padding: 13px 15px;
+      border: 1.5px solid var(--line); border-radius: 12px;
+      font-size: 15px; font-family: inherit;
+      background: var(--bg); color: var(--ink);
+      transition: border-color 0.15s, box-shadow 0.15s, background 0.15s;
+    }
+    form.lead-form input:focus,
+    form.lead-form textarea:focus {
+      outline: none; border-color: var(--brand); background: #fff;
+      box-shadow: 0 0 0 4px rgba(31, 174, 99, 0.14);
+    }
+    form.lead-form textarea { resize: vertical; min-height: 96px; }
+    form.lead-form button {
+      border: none; border-radius: 12px; padding: 15px;
+      font-weight: 700; font-size: 16px; cursor: pointer;
+      background: linear-gradient(135deg, #1fae63, #0e8a4c); color: #fff;
+      box-shadow: 0 10px 24px rgba(31, 174, 99, 0.3);
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    form.lead-form button:hover { transform: translateY(-2px); box-shadow: 0 14px 30px rgba(31, 174, 99, 0.38); }
+    .form-note { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .form-note a { color: var(--brand-2); text-decoration: underline; }
+
+    /* ===== Подвал ===== */
+    footer {
+      background: var(--deep-2); color: #9fc0ad;
+      text-align: center; padding: 34px 20px; font-size: 14px;
+    }
+    footer a { color: #a5e3b0; text-decoration: underline; }
+
+    /* ===== Лайтбокс ===== */
+    .lightbox {
+      position: fixed; inset: 0; z-index: 300;
+      background: rgba(4, 15, 11, 0.94);
+      display: flex; align-items: center; justify-content: center;
+      padding: 20px;
+    }
+    .lightbox[hidden] { display: none; }
+    .lightbox img { max-width: 100%; max-height: 86vh; border-radius: 14px; box-shadow: 0 24px 70px rgba(0,0,0,0.55); }
+    .lightbox-close {
+      position: absolute; top: 16px; right: 16px;
+      width: 46px; height: 46px; border-radius: 50%;
+      border: none; cursor: pointer;
+      background: rgba(255,255,255,0.14); color: #fff;
+      font-size: 26px; line-height: 1;
+    }
+
+    /* ===== Мобильная панель ===== */
+    .mobile-bar { display: none; }
+
+    /* ===== Появление при скролле ===== */
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.in { opacity: 1; transform: none; }
+
+    @media (max-width: 900px) {
+      .nav { display: none; }
+    }
+    @media (max-width: 768px) {
+      section { padding: 60px 18px; }
+      .hero { padding: 84px 18px 92px; }
+      .stats { gap: 26px; margin-top: 40px; }
+      .stat b { font-size: 23px; }
+      .contacts-grid { grid-template-columns: 1fr; }
+      .contact-block { padding: 22px; }
+      body { padding-bottom: 84px; }
+      .mobile-bar {
+        display: flex; gap: 8px;
+        position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 150;
+        padding: 8px; border-radius: 999px;
+        background: rgba(6, 36, 25, 0.92);
+        backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+        border: 1px solid rgba(255,255,255,0.12);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      }
+      .mobile-bar a {
+        flex: 1; text-align: center; padding: 12px 8px; border-radius: 999px;
+        font-weight: 700; font-size: 15px; color: #fff;
+      }
+      .mobile-bar .bar-primary { background: linear-gradient(135deg, #1fae63, #0e8a4c); }
+      .mobile-bar .bar-ghost { background: rgba(255,255,255,0.12); }
+    }
   </style>
 </head>
 <body>
-<header><div class="logo">СТОЙДОМ</div></header>
 
-<section class="hero">
-  <h1>Все виды строительных работ</h1>
-  <p>Работаем по Москве и Московской области. Качественно, в срок, с гарантией.</p>
-  <a class="btn" href="tel:+79030316116">Позвонить: +7 903 031-61-16</a>
-</section>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#top">СтройДом</a>
+      <nav class="nav">
+        <a href="#services">Услуги</a>
+        <a href="#works">Работы</a>
+        <a href="#cities">Города</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="header-phone" href="tel:+79030316116">+7 903 031-61-16</a>
+    </div>
+  </header>
 
-<section>
-  <div class="container">
-    <h2>Наши услуги</h2>
-    <div class="grid">
-      <div class="card"><h3>Строительство домов</h3><p>Каркасные и брусовые дома под ключ.</p></div>
-      <div class="card"><h3>Беседки и террасы</h3><p>Беседки, навесы, террасы из дерева.</p></div>
-      <div class="card"><h3>Бани и постройки</h3><p>Бани, гаражи, хозблоки.</p></div>
-      <div class="card"><h3>Заборы и дорожки</h3><p>Заборы, бетонные дорожки, отмостка.</p></div>
-      <div class="card"><h3>Ремонт и отделка</h3><p>Внутренняя и внешняя отделка.</p></div>
-      <div class="card"><h3>Фундамент</h3><p>Фундаменты, плиты, земляные работы.</p></div>
+  <div class="hero" id="top">
+    <div class="container">
+      <div class="badge"><i></i> Работаем по всей Московской области</div>
+      <h1>Строительные и ремонтные работы <span class="accent">в Московской области</span></h1>
+      <p>Каркасные дома, строительство домов под ключ, фундамент, бетонные работы, отмостка, бетонный заезд, пристройка к дому, терраса, веранда, обшивка сайдингом, ремонт, отделка, кровля, бани и срубы.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#lead-form">Оставить заявку</a>
+        <a class="btn btn-ghost" href="tel:+79030316116">Позвонить</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>16</b><span>направлений работ</span></div>
+        <div class="stat"><b>50+</b><span>городов Подмосковья</span></div>
+        <div class="stat"><b>Полный цикл</b><span>от фундамента до отделки</span></div>
+      </div>
     </div>
   </div>
-</section>
 
-<section class="advantages">
-  <div class="container">
-    <h2>Почему выбирают нас</h2>
-    <div class="grid">
-      <div class="card"><h3>10+ лет опыта</h3><p>Мастер — Иван и команда.</p></div>
-      <div class="card"><h3>Сроки в договоре</h3><p>Работаем точно по смете.</p></div>
-      <div class="card"><h3>Гарантия</h3><p>На все виды работ.</p></div>
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Что мы делаем</span>
+        <h2>Наши услуги</h2>
+        <p>Строительство, ремонт и отделка частных домов, бань и дач — всё в одних руках.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/></svg></div><h3>Каркасные дома под ключ</h3><p>Строительство каркасных домов для постоянного проживания и дач.</p></div>
+        <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/><path d="m9 14 2 2 4-4"/></svg></div><h3>Строительство домов под ключ</h3><p>Дома из бруса, газоблока, кирпича и СИП-панелей. Фундаменты, мансарды, пристройки.</p></div>
+        <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg></div><h3>Устройство фундамента</h3><p>Фундаментные работы для домов, бань, пристроек и хозяйственных построек.</p></div>
+        <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 12h18M9 5v7M15 12v7"/></svg></div><h3>Бетонные работы</h3><p>Бетонирование площадок, дорожек, оснований и других конструкций.</p></div>
+        <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Отмостка вокруг дома</h3><p>Устройство отмостки для защиты фундамента от влаги и разрушения.</p></div>
+        <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 21 8 3M20 21 16 3"/><path d="M12 5v3M12 11v3M12 17v3"/></svg></div><h3>Бетонный заезд под машину</h3><p>Бетонирование заезда, площадки под автомобиль и дорожек.</p></div>
+        <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/><path d="M12 13v4M10 15h4"/></svg></div><h3>Пристройка к дому</h3><p>Пристройки к дому: комнаты, веранды, тамбуры, хозяйственные блоки.</p></div>
+        <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 9h18"/><path d="M5 9v11M19 9v11"/><path d="M9 9v5M15 9v5"/></svg></div><h3>Терраса</h3><p>Строительство террас к дому и отдельно стоящих террас.</p></div>
+        <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="m2 12 10-7 10 7"/><path d="M5 11v10M19 11v10"/><path d="M5 16h14"/></svg></div><h3>Веранда</h3><p>Строительство веранд и крытых площадок для отдыха.</p></div>
+        <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9.5h18M3 14.5h18"/></svg></div><h3>Обшивка дома сайдингом</h3><p>Обшивка дома сайдингом, утепление и наружная отделка.</p></div>
+        <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="m14 4 6 6-3 3-6-6 3-3Z"/><path d="m11 7-8 8v3h3l8-8"/></svg></div><h3>Ремонт квартир и домов</h3><p>Черновой и чистовой ремонт квартир, домов и дач.</p></div>
+        <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="13" height="5" rx="1.5"/><path d="M17 6.5h3v4h-8V14"/><rect x="10" y="14" width="4" height="6" rx="1.5"/></svg></div><h3>Отделочные работы</h3><p>Штукатурка, шпаклёвка, покраска, обои, плитка, гипсокартон, стяжка пола.</p></div>
+        <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="m2 12 10-7 10 7"/><path d="M5 11v9h14v-9"/><path d="M9 15h6"/></svg></div><h3>Ремонт кровли</h3><p>Устранение протечек, ремонт стропильной системы, обрешётки и кровельного покрытия.</p></div>
+        <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="m2 12 10-7 10 7"/><path d="M5 11v9h14v-9"/><path d="M12 13v4m0 0-2-2m2 2 2-2"/></svg></div><h3>Замена кровли</h3><p>Полная или частичная замена кровельного покрытия.</p></div>
+        <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="m2 12 10-7 10 7"/><path d="M5 11v9h14v-9"/><path d="M12 11v9M8 15h1M15 15h1"/></svg></div><h3>Кровля и фасады</h3><p>Монтаж кровли, обустройство фасадов, обсада окон и дверей.</p></div>
+        <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="3"/><circle cx="8" cy="16" r="3"/><path d="M11 9h8M11 16h8"/></svg></div><h3>Бани и срубы</h3><p>Строительство бань из бревна, изготовление и сборка срубов, беседки, веранды и террасы.</p></div>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="contacts">
-  <div class="container">
-    <h2>Контакты</h2>
-    <p>Звоните или пишите в WhatsApp — рассчитаем бесплатно.</p>
-    <p><strong>+7 (903) 031-61-16</strong> (Иван)</p>
-    <p>Москва и Московская область</p>
-    <a class="btn" href="https://wa.me/79030316116" target="_blank">Написать в WhatsApp</a>
-  </div>
-</section>
+  <section id="works">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Портфолио</span>
+        <h2>Фотографии наших работ</h2>
+        <p>Нажмите на фото, чтобы увеличить.</p>
+      </div>
+      <div id="gallery" class="gallery"></div>
+    </div>
+  </section>
 
-<footer>© 2026 СТОЙДОМ</footer>
+  <section class="cities-section" id="cities">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">География</span>
+        <h2>Работаем в городах Московской области</h2>
+      </div>
+      <div class="chips reveal">
+        <span class="chip">Домодедово</span><span class="chip">Ступино</span><span class="chip">Чехов</span><span class="chip">Подольск</span><span class="chip">Балашиха</span><span class="chip">Химки</span><span class="chip">Мытищи</span><span class="chip">Люберцы</span><span class="chip">Королёв</span><span class="chip">Красногорск</span><span class="chip">Одинцово</span><span class="chip">Электросталь</span><span class="chip">Щёлково</span><span class="chip">Серпухов</span><span class="chip">Коломна</span><span class="chip">Долгопрудный</span><span class="chip">Раменское</span><span class="chip">Дмитров</span><span class="chip">Пушкино</span><span class="chip">Жуковский</span><span class="chip">Ногинск</span><span class="chip">Сергиев Посад</span><span class="chip">Солнечногорск</span><span class="chip">Клин</span><span class="chip">Воскресенск</span><span class="chip">Истра</span><span class="chip">Лобня</span><span class="chip">Лыткарино</span><span class="chip">Дубна</span><span class="chip">Егорьевск</span><span class="chip">Наро-Фоминск</span><span class="chip">Можайск</span><span class="chip">Волоколамск</span><span class="chip">Зарайск</span><span class="chip">Кашира</span><span class="chip">Орехово-Зуево</span><span class="chip">Павловский Посад</span><span class="chip">Реутов</span><span class="chip">Фрязино</span><span class="chip">Бронницы</span><span class="chip">Дзержинский</span><span class="chip">Котельники</span><span class="chip">Протвино</span><span class="chip">Пущино</span><span class="chip">Талдом</span><span class="chip">Рошаль</span><span class="chip">Электрогорск</span><span class="chip">Красноармейск</span><span class="chip">Лосино-Петровский</span><span class="chip">Ивантеевка</span><span class="chip">Звенигород</span><span class="chip">Видное</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacts" style="padding-top:0;">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Обратная связь</span>
+        <h2>Свяжитесь с нами</h2>
+        <p>Позвоните, напишите в мессенджер или оставьте заявку — перезвоним.</p>
+      </div>
+
+      <div class="contacts-grid">
+        <div class="contact-block reveal">
+          <h3>Контакты</h3>
+          <p class="contact-line">Телефон: <a href="tel:+79030316116">+7 903 031-61-16</a></p>
+          <p class="contact-line">Доп. телефон: <a href="tel:+79099297999">+7 (909) 929-79-99</a></p>
+          <p class="contact-line">Email: <a href="mailto:zip5613@yandex.ru">zip5613@yandex.ru</a></p>
+
+          <div class="messengers">
+            <a class="msg msg-wa" href="https://wa.me/79030316116" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="msg msg-tg" href="https://t.me/+79030316116" target="_blank" rel="noopener">Telegram</a>
+            <a class="msg msg-max" href="https://max.ru/79030316116" target="_blank" rel="noopener">MAX</a>
+          </div>
+        </div>
+
+        <div class="contact-block reveal" id="lead-form">
+          <h3>Оставить заявку</h3>
+          <form class="lead-form" action="https://formspree.io/f/ВАШ_ID" method="POST">
+            <input type="text" name="name" placeholder="Ваше имя" required>
+            <input type="tel" name="phone" placeholder="Телефон" required>
+            <textarea name="message" placeholder="Опишите задачу (что нужно построить или отремонтировать)"></textarea>
+            <button type="submit">Отправить заявку</button>
+            <p class="form-note">Нажимая кнопку, вы соглашаетесь с <a href="/privacy.html" target="_blank" rel="noopener">политикой конфиденциальности</a>.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 СтройДом. Все права защищены. · <a href="/privacy.html">Политика конфиденциальности</a>
+  </footer>
+
+  <div class="mobile-bar">
+    <a class="bar-primary" href="tel:+79030316116">Позвонить</a>
+    <a class="bar-ghost" href="#lead-form">Заявка</a>
+  </div>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" id="lightbox-close" aria-label="Закрыть">×</button>
+    <img id="lightbox-img" src="" alt="">
+  </div>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "GeneralContractor",
+    "name": "СтройДом",
+    "description": "Строительные и ремонтные работы в Московской области: каркасные дома, фундамент, бетонные работы, кровля, фасады, бани и срубы.",
+    "telephone": "+7-903-031-61-16",
+    "email": "zip5613@yandex.ru",
+    "areaServed": { "@type": "AdministrativeArea", "name": "Московская область" },
+    "address": { "@type": "PostalAddress", "addressRegion": "Московская область", "addressCountry": "RU" },
+    "priceRange": "$$",
+    "openingHours": "Mo-Su 08:00-20:00"
+  }
+  </script>
+
+  <script>
+  /* ===== Появление секций при скролле ===== */
+  (function () {
+    var els = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) {
+      els.forEach(function (el) { el.classList.add('in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    els.forEach(function (el) { io.observe(el); });
+  })();
+
+  /* ===== Авто-галерея из GitHub ===== */
+  (async function () {
+    var gallery = document.getElementById('gallery');
+    if (!gallery) return;
+
+    var host = location.hostname;
+    var user = host.split('.')[0];
+    var parts = location.pathname.split('/').filter(Boolean);
+    var repo = parts.length ? parts[0] : user + '.github.io';
+
+    async function fetchImages(path) {
+      path = path || '';
+      var url = 'https://api.github.com/repos/' + user + '/' + repo + '/contents/' + path;
+      var res = await fetch(url);
+      if (!res.ok) throw new Error('GitHub API error');
+      var items = await res.json();
+      var images = [];
+      for (var i = 0; i < items.length; i++) {
+        var item = items[i];
+        if (item.type === 'file' && /\.(jpe?g|png|webp|gif)$/i.test(item.name)) {
+          images.push(item);
+        } else if (item.type === 'dir' && item.name.charAt(0) !== '.') {
+          var sub = await fetchImages(item.path);
+          images = images.concat(sub);
+        }
+      }
+      return images;
+    }
+
+    function openLightbox(src) {
+      var lb = document.getElementById('lightbox');
+      var img = document.getElementById('lightbox-img');
+      img.src = src;
+      lb.hidden = false;
+    }
+
+    try {
+      var images = await fetchImages();
+      images.sort(function (a, b) { return a.name.localeCompare(b.name, undefined, { numeric: true }); });
+      if (!images.length) {
+        gallery.innerHTML = '<p style="grid-column:1/-1;text-align:center;color:#5d7267;">Фотографии пока не загружены. Загрузите фото в формате JPG или PNG в репозиторий.</p>';
+        return;
+      }
+      images.forEach(function (file) {
+        var card = document.createElement('div');
+        card.className = 'photo';
+        var img = document.createElement('img');
+        img.src = file.download_url;
+        img.alt = 'Фото наших работ';
+        img.loading = 'lazy';
+        img.addEventListener('click', function () { openLightbox(file.download_url); });
+        card.appendChild(img);
+        gallery.appendChild(card);
+      });
+    } catch (e) {
+      gallery.innerHTML = '<p style="grid-column:1/-1;text-align:center;color:#5d7267;">Не удалось загрузить галерею. Проверьте, что сайт открыт по адресу GitHub Pages.</p>';
+      console.error(e);
+    }
+  })();
+
+  /* ===== Лайтбокс ===== */
+  (function () {
+    var lb = document.getElementById('lightbox');
+    var close = document.getElementById('lightbox-close');
+    if (!lb) return;
+    function hide() { lb.hidden = true; document.getElementById('lightbox-img').src = ''; }
+    close.addEventListener('click', hide);
+    lb.addEventListener('click', function (e) { if (e.target === lb) hide(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') hide(); });
+  })();
+
+  /* ===== Форма: пока нет Formspree — отправка в WhatsApp ===== */
+  (function () {
+    var form = document.querySelector('form.lead-form');
+    if (!form) return;
+    var action = form.getAttribute('action') || '';
+    if (action.indexOf('ВАШ_ID') === -1) return;
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var name = form.elements['name'].value.trim();
+      var phone = form.elements['phone'].value.trim();
+      var message = form.elements['message'].value.trim();
+
+      var text = 'Заявка с сайта СтройДом\n' +
+                 'Имя: ' + name + '\n' +
+                 'Телефон: ' + phone +
+                 (message ? '\nЗадача: ' + message : '');
+
+      window.location.href = 'https://wa.me/79030316116?text=' + encodeURIComponent(text);
+    });
+  })();
+  </script>
+
 </body>
 </html>
